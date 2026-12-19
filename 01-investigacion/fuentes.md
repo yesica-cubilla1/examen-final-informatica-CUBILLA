@@ -89,7 +89,7 @@ La ocupación de equilibrio del 44,7% calculada para el paquete queda por debajo
 - **Pregunta que hice:** Requerimiento: Indicadores de gestión hotelera (ocupación, tarifa promedio e ingreso por habitación disponible).
 Tarea: a partir del contexto y el requerimiento proponer
 Salida: tabla con datos
-- **Dato obtenido:** Los indicadores hoteleros del paquete deben medirse sobre noches-cabaña disponibles, no solo sobre paquetes vendidos. Con 10 cabañas y 120 días de temporada, el Ecolodge dispone de 1.200 noches-cabaña, pero solo puede comercializar 800 noches dentro de paquetes de 3 días y 2 noches.
+- **Dato obtenido:**  Los indicadores hoteleros del paquete deben medirse sobre noches-cabaña disponibles, no solo sobre paquetes vendidos. Con 10 cabañas y 120 días de temporada, el Ecolodge dispone de 1.200 noches-cabaña, pero solo puede comercializar 800 noches dentro de paquetes de 3 días y 2 noches.
 
 Fórmulas aplicadas
 Indicador	Fórmula	Unidad
