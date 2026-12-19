@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** [[MI PRESENTACION EN GAMMA.APP](https://gamma.app/docs/Rentabilidad-del-paquete-Selva-ai3jifrq37p2ehh)]
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
