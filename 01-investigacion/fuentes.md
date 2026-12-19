@@ -5,7 +5,8 @@
 ---
 
 ## Búsqueda 1
-- **Pregunta que hice:**Rol: Actua como experto en Costos y rentabilidad de la temporada
+- **Pregunta que hice:**
+- Rol: Actua como experto en Costos y rentabilidad de la temporada
 Contexto: Ecolodge Arroyo Verde es un alojamiento de naturaleza de la provincia de Misiones, cerca de Puerto Iguazú, con 10 cabañas y actividades guiadas en la selva: senderismo, avistaje de aves y kayak en el arroyo.
 Para la temporada de verano 2027, la empresa quiere lanzar el paquete "Selva 3 días / 2 noches", dirigido principalmente a turistas de Brasil y Paraguay, además del público argentino.
 Requerimiento: Punto de equilibrio y margen de contribución aplicados a un alojamiento.
