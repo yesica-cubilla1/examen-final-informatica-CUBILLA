@@ -1,4 +1,5 @@
 # Síntesis (NotebookLM)
+[[INVESTIGACION NOTEBOOK LM](https://notebook.google.com/notebook/12ce82be-fc4b-4b1c-895e-94532344556a?authuser=1)]
 
 **Pregunta de tu consigna:** la pregunta de tu módulo (figura en tu consigna de la carpeta `consignas/`).
 
